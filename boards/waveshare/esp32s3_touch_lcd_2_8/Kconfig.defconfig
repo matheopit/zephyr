@@ -1,0 +1,33 @@
+# Copyright (c) 2025 Gourgue Mathieu
+# SPDX-License-Identifier: Apache-2.0
+
+if BOARD_ESP32S3_TOUCH_LCD_2_8_ESP32S3_PROCPU
+
+config KERNEL_MEM_POOL
+	default y
+
+config DISPLAY
+	default y
+
+config LED
+	default y
+
+config RTC
+	default y
+
+config MCPWM_ESP32
+default y
+
+config PWM_LED_ESP32
+default y
+
+config LED_PWM
+default y
+
+config PWM
+	default y
+
+configdefault LV_COLOR_16_SWAP
+	default y if LVGL
+
+endif # BOARD_ESP32S3_TOUCH_LCD_2_8_ESP32S3_PROCPU
